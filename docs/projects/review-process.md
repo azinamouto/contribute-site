@@ -39,7 +39,7 @@ The questions are cumulative across maturity levels. Projects should explain
 when a question does not apply to their circumstances.
 
 See the
-[official GTR questionnaire](https://github.com/cncf/toc/blob/main/toc_subprojects/project-reviews-subproject/general-technical-questions.md)
+[official GTR questionnaire](https://github.com/cncf/toc/blob/main/operations/project-reviews/general-technical-questions.md)
 for the complete questions and instructions.
 
 ## Governance Review (GR)
@@ -68,7 +68,7 @@ The review can identify strengths, areas requiring improvement, and concerns
 that need resolution.
 
 See the
-[official Governance Review template](https://github.com/cncf/toc/blob/main/toc_subprojects/project-reviews-subproject/governance-review-template.md)
+[official Governance Review template](https://github.com/cncf/toc/blob/main/operations/project-reviews/governance-review-template.md)
 for the complete assessment criteria.
 
 ## Why are these questions asked?
@@ -88,7 +88,7 @@ users, contributors, and long-term operation.
 | Observability and troubleshooting  | Examines how operators identify, investigate, and respond to production problems.                                |
 
 These explanations summarize themes from the
-[General Technical Review questionnaire](https://github.com/cncf/toc/blob/main/toc_subprojects/project-reviews-subproject/general-technical-questions.md).
+[General Technical Review questionnaire](https://github.com/cncf/toc/blob/main/operations/project-reviews/general-technical-questions.md).
 They do not replace the questionnaire or its maturity-specific guidance.
 
 ### Governance review questions
@@ -103,7 +103,7 @@ They do not replace the questionnaire or its maturity-specific guidance.
 | Contributor participation      | Explores whether contributors have clear ways to participate, communicate, and advance within the project. |
 
 The
-[Governance Review template](https://github.com/cncf/toc/blob/main/toc_subprojects/project-reviews-subproject/governance-review-template.md)
+[Governance Review template](https://github.com/cncf/toc/blob/main/operations/project-reviews/governance-review-template.md)
 provides the specific assessment topics and maturity-level expectations.
 
 ## Preparing for reviews
